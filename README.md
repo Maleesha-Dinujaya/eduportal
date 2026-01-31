@@ -42,7 +42,7 @@ A comprehensive, modern Learning Management System (LMS) frontend built with **R
 1.  **Clone the repository**
     ```bash
     git clone <repository-url>
-    cd project-bolt-sb1-ztxucnar
+    cd project
     ```
 
 2.  **Install dependencies**
